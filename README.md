@@ -68,3 +68,17 @@ Developed as a practical Python project exploring network simulation, failure de
 ⸻
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+Project Name: WaslNet
+Language: Python
+Interface: Tkinter
+## Screenshots
+
+### Network Overview
+![Network](1.png)
+
+### Alternative Route
+![Alternative Route](2.png)
+
+### Network Failure
+![No Route](3.png)
