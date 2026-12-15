@@ -1,71 +1,70 @@
-WaslNet – Network Simulator
+🌐 WaslNet — Decentralized Network Simulator
 
-Overview
+Simulating Network Resilience, Node Failures, and Alternative Routing Paths.
 
-WaslNet is a Python-based network simulation project designed to demonstrate basic network connectivity, node failure, recovery, and alternative path discovery.
+WaslNet is a Python-based network simulation project designed to demonstrate how a decentralized network can respond to node failures and maintain connectivity through alternative routing paths.
 
-The project provides a graphical interface that allows users to simulate network failures and observe how the network responds.
-
-Features
-
-* Network Visualization: Displays four interconnected network nodes.
-* Node Failure Simulation: Allows users to disable selected nodes.
-* Node Recovery: Restores disabled nodes to active status.
-* Alternative Path Discovery: Uses Breadth-First Search (BFS) to find an available route between Node A and Node D.
-* Network Status: Displays active and failed nodes.
-* Visual Feedback: Uses colors to represent node status and available routes.
-
-Technologies Used
-
-* Python
-* Tkinter
-* Collections (Deque)
-* Breadth-First Search (BFS)
-
-Network Topology
-
-The simulated network consists of four nodes:
-
-* Node A
-* Node B
-* Node C
-* Node D
-
-Each node is connected to two neighboring nodes, creating alternative paths between the source and destination.
-
-How to Run
-
-1. Install Python 3.
-2. Clone this repository:
-
-git clone https://github.com/ameralo/Wasl-Net.git
-
-3. Navigate to the project folder:
-
-cd Wasl-Net
-
-4. Run the graphical simulator:
-
-python visual.py
-
-To run the command-line version:
-
-python main.py
-
-Project Structure
-
-Wasl-Net/
-│
-├── main.py
-├── visual.py
-└── README.md
-
-Purpose
-
-This project demonstrates fundamental networking concepts, including network topology, node availability, failure simulation, and path discovery.
+The project provides a simple visual environment where users can manage network nodes, simulate failures, recover nodes, and observe how the network responds.
 
 ⸻
 
-Project Name: WaslNet
-Language: Python
-Interface: Tkinter
+✨ Key Features
+
+* Network Visualization: View network nodes and their connections through an interactive graphical interface.
+* Node Failure Simulation: Disable individual nodes to simulate network failures.
+* Node Recovery: Restore failed nodes and bring them back online.
+* Alternative Path Detection: Search for alternative routes when a network node becomes unavailable.
+* Automatic Failure Detection: Identify active and failed nodes.
+* Real-Time Network Updates: Visualize changes in network status and connectivity.
+
+🖥️ Technologies Used
+
+Technology	Purpose
+Python	Core programming language
+Tkinter	Graphical User Interface
+
+
+📸 Project Preview
+
+The simulator displays four interconnected nodes (A, B, C, and D).
+
+Users can disable or recover nodes and test whether an alternative route is available between the network endpoints.
+
+🚀 Getting Started
+
+Requirements
+
+* Python 3.x
+* Visual Studio Code (recommended)
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/ameralo/Wasl-Net.git
+
+Navigate to the project folder:
+
+cd Wasl-Net
+
+Run the graphical simulator:
+
+python visual.py
+
+Run the network logic:
+
+python main.py
+
+🎯 Project Objective
+
+The main objective of WaslNet is to demonstrate network resilience and the importance of alternative routing mechanisms in maintaining connectivity when network components fail.
+
+👨‍💻 Developer
+
+WaslNet Project
+
+Developed as a practical Python project exploring network simulation, failure detection, and alternative routing.
+
+⸻
+
+⭐ If you find this project interesting, feel free to explore the repository!
