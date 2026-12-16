@@ -75,10 +75,10 @@ Interface: Tkinter
 ## Screenshots
 
 ### Network Overview
-![Network](1.png)
+![Network Overview](2.png)
 
 ### Alternative Route
-![Alternative Route](2.png)
+![Alternative Route](3.png)
 
 ### Network Failure
-![No Route](3.png)
+![Network Failure](1.png)
